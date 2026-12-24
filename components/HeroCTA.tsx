@@ -38,8 +38,8 @@ export default function HeroCTA() {
       <a
         className="group bg-white px-3 py-1.5 xsx1:px-7 xsx1:py-3 flex items-center gap-2 rounded-full outline-none shadow-lg 
         buttonInteractive transition cursor-pointer borderBlack dark:bg-white/20"
-        href="/CV.pdf"
-        download={true}
+        href="/Isuru_Chamara_CV_2026.pdf"
+        download="Isuru_Chamara_CV_2026.pdf"
       >
         {screenWidth > 420 ? "Download CV" : "CV"}
         <HiDownload className="opacity-70 group-hover:opacity-100 group-hover:translate-y-1 transition" />
