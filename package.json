@@ -39,6 +39,9 @@
   "overrides": {
     "next": {
       "postcss": "$postcss"
+    },
+    "htmlparser2@8": {
+      "domutils": "4.1.2"
     }
   },
   "engines": {
