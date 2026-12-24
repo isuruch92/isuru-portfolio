@@ -94,7 +94,9 @@ export default function Skills() {
                         skill.isLocalAsset ||
                         (theme === "dark" && skill.isDarkModeLocalAsset)
                           ? `/logos/${skill.id}.${skill.ext}`
-                          : `https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${
+                          : `https://cdn.jsdelivr.net/gh/devicons/devicon@${
+                              "deviconVersion" in skill ? skill.deviconVersion : "latest"
+                            }/icons/${
                               skill.id
                             }/${skill.id}-${
                               theme === "dark" && skill.isDarkModePlain

@@ -436,6 +436,7 @@ export const categorizedSkillsData = [
       {
         name: "Framer Motion",
         id: "framermotion",
+        deviconVersion: "v2.16.0",
         ext: "svg",
         version: "v11",
         isPlainWordmark: false,
@@ -691,6 +692,7 @@ export const categorizedSkillsData = [
       {
         name: "AWS S3, EC2, Lambda, Cloudfront, RDS",
         id: "amazonwebservices",
+        deviconVersion: "v2.16.0",
         ext: "svg",
         version: null,
         isPlainWordmark: false,
