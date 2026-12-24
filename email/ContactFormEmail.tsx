@@ -23,9 +23,9 @@ export default function ContactFormEmail({
 }: ContactFormEmailProps) {
   return (
     <Html>
-      <Head />
-      <Preview>New message from your portfolio site</Preview>
       <Tailwind>
+        <Head />
+        <Preview>New message from your portfolio site</Preview>
         <Body className="bg-gray-100 font-sans leading-relaxed text-gray-800">
           <Container>
             <Section className="bg-white shadow-md border border-gray-200 rounded-lg overflow-hidden my-10 px-10 py-6">

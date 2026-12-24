@@ -67,7 +67,7 @@ export default function ExperienceItem({
     >
       <h3 className="font-semibold capitalize sm:!text-xl">{item.title}</h3>
 
-      <span className="flex items-center justify-between max-[500px]:items-start max-[500px]:flex-col flex-wrap">
+      <span className="flex items-center justify-between compact:items-start compact:flex-col flex-wrap">
         <p className="font-normal !mt-0 sm:!text-lg !text-slate-800 dark:!text-white">
           {item.company}
         </p>
@@ -76,7 +76,7 @@ export default function ExperienceItem({
         </p>
       </span>
 
-      <p className="!mt-1 !font-normal !text-slate-700 dark:!text-white/70 !text-sm max-[500px]:!text-[0.813rem] text-justify">
+      <p className="!mt-1 !font-normal !text-slate-700 dark:!text-white/70 !text-sm compact:!text-[0.813rem] text-justify">
         {item.description.length > 205 ? (
           !isExpanded ? (
             <React.Fragment>

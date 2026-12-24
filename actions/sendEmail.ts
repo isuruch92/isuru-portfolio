@@ -30,7 +30,7 @@ export async function sendEmail(formData: FormData) {
       from: "hello@isuruch.com",
       to: "isuruch92@gmail.com",
       subject: "Message from portfolio contact form",
-      reply_to: senderEmail as string,
+      replyTo: senderEmail as string,
       react: React.createElement(ContactFormEmail, {
         message: message as string,
         senderEmail: senderEmail as string,

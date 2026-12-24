@@ -47,7 +47,7 @@ export default function Skills() {
       {categorizedSkillsData.map((category, idx) => (
         <div key={category.category}>
           <motion.h3
-            className="text-lg font-bold max-[500px]:text-left text-slate-700 dark:text-white/70"
+            className="text-lg font-bold compact:text-left text-slate-700 dark:text-white/70"
             variants={fadeInAnimationVariants}
             initial="initial"
             whileInView="animate"
@@ -58,7 +58,7 @@ export default function Skills() {
           >
             {category.category}
           </motion.h3>
-          <ul className="flex flex-wrap max-[500px]:justify-start justify-center gap-4 text-lg text-slate-800 mt-6 mb-6">
+          <ul className="flex flex-wrap compact:justify-start justify-center gap-4 text-lg text-slate-800 mt-6 mb-6">
             {category.skills.map((skill, index) => (
               <motion.div
                 key={index}
@@ -94,7 +94,9 @@ export default function Skills() {
                         skill.isLocalAsset ||
                         (theme === "dark" && skill.isDarkModeLocalAsset)
                           ? `/logos/${skill.id}.${skill.ext}`
-                          : `https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${
+                          : `https://cdn.jsdelivr.net/gh/devicons/devicon@${
+                              "deviconVersion" in skill ? skill.deviconVersion : "latest"
+                            }/icons/${
                               skill.id
                             }/${skill.id}-${
                               theme === "dark" && skill.isDarkModePlain
